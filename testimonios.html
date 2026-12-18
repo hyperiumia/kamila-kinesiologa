@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Testimonios · Kamila González — Kinesióloga</title>
-<meta name="description" content="Casos de éxito y testimonios de deportistas de contacto acompañados por Kamila González, kinesióloga. Kickboxing, Muay Thai y Boxeo.">
+<meta name="description" content="Casos de éxito y testimonios de deportistas de contacto acompañados por Kamila González, kinesióloga. Kickboxing, Muay Thai, Boxeo, Jiu-Jitsu y MMA.">
 <meta name="theme-color" content="#0C1D33">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -65,7 +65,6 @@ button,input,textarea{ font:inherit; color:inherit; }
 @media(max-width:1199px){ .wrap{ grid-template-columns:repeat(8,1fr); } }
 @media(max-width:720px){ .wrap{ grid-template-columns:repeat(4,1fr); } }
 .section{ position:relative; padding:var(--section-y) 0; }
-
 .btn{
   display:inline-flex; align-items:center; gap:10px;
   font-family:"IBM Plex Mono",monospace; font-size:12px; font-weight:500;
@@ -86,7 +85,6 @@ button,input,textarea{ font:inherit; color:inherit; }
   padding:12px 16px; z-index:100; font-family:"IBM Plex Mono",monospace; font-size:12px; }
 .skip:focus{ left:0; }
 :focus-visible{ outline:2px solid var(--gold); outline-offset:3px; }
-
 .site-header{
   position:sticky; top:0; z-index:50; height:88px;
   background:transparent; border-bottom:1px solid transparent;
@@ -141,7 +139,6 @@ button,input,textarea{ font:inherit; color:inherit; }
   .nav.is-open a{ color:var(--ink); padding:14px 0; border-bottom:1px solid var(--line); width:100%; }
   .header-inner,.site-header{ height:72px; }
 }
-
 .hero{
   position:relative; color:var(--cream);
   margin-top:-88px; padding-top:88px; overflow:hidden;
@@ -169,7 +166,6 @@ button,input,textarea{ font:inherit; color:inherit; }
   color:var(--gold); line-height:1; letter-spacing:-.03em;
 }
 .stat-label{ color:var(--mist-deep); }
-
 .case{ padding:var(--section-y) 0; }
 .case--alt{ background:var(--sand); }
 .case-header{ grid-column:1 / -1; margin-bottom:clamp(32px,4vw,56px); }
@@ -194,8 +190,6 @@ button,input,textarea{ font:inherit; color:inherit; }
 }
 .case-photo{ grid-column:1 / 6; }
 .case-body{ grid-column:6 / 13; padding-left:clamp(8px,2vw,40px); }
-.case--reverse .case-photo{ grid-column:8 / 13; }
-.case--reverse .case-body{ grid-column:1 / 8; padding-left:0; padding-right:clamp(8px,2vw,40px); }
 .case-body p{ margin:0 0 18px; color:var(--ink-muted); font-size:16px; line-height:1.62; }
 .case-body p:first-child{ color:var(--ink); font-size:17px; }
 .case-photo .photo-frame{
@@ -210,7 +204,6 @@ button,input,textarea{ font:inherit; color:inherit; }
 .case-photo .photo-tag b{ color:var(--gold-light); font-weight:500; }
 .case-photo figcaption{ margin-top:12px; color:var(--ink-muted); }
 .case-footer{ grid-column:1 / -1; margin-top:clamp(32px,4vw,48px); }
-
 .case-tags{ display:flex; flex-wrap:wrap; gap:10px; margin-bottom:clamp(28px,3vw,40px); }
 .tag{
   display:inline-flex; align-items:center; gap:8px;
@@ -232,7 +225,6 @@ button,input,textarea{ font:inherit; color:inherit; }
   font-size:clamp(17px,1.5vw,21px); line-height:1.5; color:var(--ink);
   letter-spacing:-.01em;
 }
-
 .cta-band{
   background:
     radial-gradient(ellipse at 30% 60%,rgba(28,58,92,.6) 0%,transparent 55%),
@@ -243,7 +235,6 @@ button,input,textarea{ font:inherit; color:inherit; }
 .cta-inner{ grid-column:2 / 12; text-align:center; }
 .cta-inner .h2{ margin-bottom:24px; }
 .cta-inner .lead{ color:#D0C8BD; max-width:48ch; margin:0 auto 40px; }
-
 .site-footer{
   background:var(--navy-deep); color:var(--cream);
   padding:clamp(56px,7vw,96px) 0 0; overflow:hidden; position:relative;
@@ -285,7 +276,6 @@ button,input,textarea{ font:inherit; color:inherit; }
   .footer-links{ grid-column:1 / -1; margin-top:32px; }
   .footer-legal{ grid-column:1 / -1; text-align:left; margin-top:32px; }
 }
-
 .reveal{
   opacity:0; transform:translateY(24px);
   transition:opacity .8s var(--ease),transform .8s var(--ease);
@@ -307,14 +297,11 @@ button,input,textarea{ font:inherit; color:inherit; }
 body.is-loaded .hero-title .l span{ opacity:1; transform:none; }
 body.is-loaded .hero-title .l:nth-child(2) span{ transition-delay:.09s; }
 body.is-loaded .hero-title .l:nth-child(3) span{ transition-delay:.18s; }
-
 @media(max-width:1199px){
   .hero-main{ grid-column:1 / -1; }
   .hero-title{ font-size:clamp(42px,8vw,88px); }
   .case-photo{ grid-column:1 / -1; max-width:480px; }
-  .case-body{ grid-column:1 / -1; padding-left:0 !important; padding-right:0 !important; margin-top:32px; }
-  .case--reverse .case-photo{ grid-column:1 / -1; }
-  .case--reverse .case-body{ grid-column:1 / -1; }
+  .case-body{ grid-column:1 / -1; padding-left:0 !important; margin-top:32px; }
   .cta-inner{ grid-column:1 / -1; }
 }
 @media(max-width:720px){
@@ -379,15 +366,15 @@ body.is-loaded .hero-title .l:nth-child(3) span{ transition-delay:.18s; }
       </p>
       <div class="hero-stats">
         <div class="stat">
-          <span class="stat-num">05</span>
+          <span class="stat-num">07</span>
           <span class="mono stat-label">Casos documentados</span>
         </div>
         <div class="stat">
-          <span class="stat-num">05</span>
+          <span class="stat-num">07</span>
           <span class="mono stat-label">Deportistas acompañados</span>
         </div>
         <div class="stat">
-          <span class="stat-num">03</span>
+          <span class="stat-num">06</span>
           <span class="mono stat-label">Disciplinas</span>
         </div>
       </div>
@@ -400,6 +387,49 @@ body.is-loaded .hero-title .l:nth-child(3) span{ transition-delay:.18s; }
     <div class="case-header reveal">
       <div class="case-top">
         <span class="case-num">01</span>
+        <div>
+          <h2 class="h3 line-draw">Lucio Guiñazú</h2>
+          <p class="mono case-role">Deportista de contacto | Boxeo, Kickboxing y K1</p>
+        </div>
+      </div>
+      <p class="case-highlight">Actual doble campeón nacional de Kickboxing</p>
+      <p class="case-diagnosis">Sospecha diagnóstica: Proceso inflamatorio de los tejidos blandos y tendones asociados a la movilidad del pie y extensión de los dedos, junto con posible compromiso inflamatorio de la región articular del primer metatarsofalángico.</p>
+    </div>
+
+    <figure class="case-photo reveal">
+      <div class="photo-frame">
+        <img src="assets/img/lg.jpeg" alt="Lucio Guiñazú, deportista de boxeo, kickboxing y K1." loading="lazy">
+      </div>
+      <figcaption class="mono photo-tag"><b>Lucio Guiñazú</b> · Doble campeón nacional</figcaption>
+    </figure>
+
+    <div class="case-body reveal" style="--d:100ms">
+      <p>Lucio acudió a atención kinésica por dolor e inflamación en el dedo gordo del pie derecho (hallux), acompañado de molestias en la región del empeine. La sintomatología se relaciona con las reiteradas patadas realizadas durante su actividad deportiva, generando limitaciones en la marcha, la carrera y la ejecución de movimientos propios de su disciplina.</p>
+      <p>Se desarrolló un plan de rehabilitación individualizado, enfocado en disminuir el dolor y la inflamación, recuperar la movilidad articular, fortalecer la musculatura involucrada y mejorar la estabilidad de ambos pies.</p>
+      <p>El tratamiento incorporó agentes físicos para modular el dolor, crioterapia, ejercicios de movilidad articular, fortalecimiento muscular y ejercicios de estabilidad, orientados a recuperar la funcionalidad y favorecer una mejor tolerancia a las demandas deportivas y laborales. Durante su proceso de rehabilitación, Lucio ha mantenido sus actividades laborales y deportivas, buscando controlar las molestias y evitar que estas interfieran recurrentemente en su desempeño.</p>
+    </div>
+
+    <div class="case-footer">
+      <div class="case-tags reveal">
+        <span class="tag">Agentes físicos</span>
+        <span class="tag">Crioterapia</span>
+        <span class="tag">Movilidad articular</span>
+        <span class="tag">Fortalecimiento</span>
+        <span class="tag">Estabilidad</span>
+      </div>
+      <div class="case-objetivo reveal">
+        <p class="mono">Objetivo</p>
+        <p>Disminuir el dolor y las molestias recurrentes del pie derecho, recuperar su movilidad y funcionalidad, mejorar la estabilidad y favorecer la continuidad de sus actividades laborales y deportivas sin limitaciones.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section case case--alt" id="caso-02">
+  <div class="wrap">
+    <div class="case-header reveal">
+      <div class="case-top">
+        <span class="case-num">02</span>
         <div>
           <h2 class="h3 line-draw">Nicole Inostroza</h2>
           <p class="mono case-role">Deportista de contacto | Kickboxing y Muay Thai</p>
@@ -439,11 +469,11 @@ body.is-loaded .hero-title .l:nth-child(3) span{ transition-delay:.18s; }
   </div>
 </section>
 
-<section class="section case case--alt" id="caso-02">
+<section class="section case" id="caso-03">
   <div class="wrap">
     <div class="case-header reveal">
       <div class="case-top">
-        <span class="case-num">02</span>
+        <span class="case-num">03</span>
         <div>
           <h2 class="h3 line-draw">Yohanny Carriel</h2>
           <p class="mono case-role">Deportista de contacto | Boxeo profesional y profesor de boxeo</p>
@@ -483,11 +513,11 @@ body.is-loaded .hero-title .l:nth-child(3) span{ transition-delay:.18s; }
   </div>
 </section>
 
-<section class="section case" id="caso-03">
+<section class="section case case--alt" id="caso-04">
   <div class="wrap">
     <div class="case-header reveal">
       <div class="case-top">
-        <span class="case-num">03</span>
+        <span class="case-num">04</span>
         <div>
           <h2 class="h3 line-draw">Christopher Ramírez</h2>
           <p class="mono case-role">Deportista de contacto | Boxeo, Kickboxing y Muay Thai</p>
@@ -526,11 +556,11 @@ body.is-loaded .hero-title .l:nth-child(3) span{ transition-delay:.18s; }
   </div>
 </section>
 
-<section class="section case case--alt" id="caso-04">
+<section class="section case" id="caso-05">
   <div class="wrap">
     <div class="case-header reveal">
       <div class="case-top">
-        <span class="case-num">04</span>
+        <span class="case-num">05</span>
         <div>
           <h2 class="h3 line-draw">Kevin Jiménez</h2>
           <p class="mono case-role">Deportista de contacto | Boxeo</p>
@@ -570,11 +600,11 @@ body.is-loaded .hero-title .l:nth-child(3) span{ transition-delay:.18s; }
   </div>
 </section>
 
-<section class="section case" id="caso-05">
+<section class="section case case--alt" id="caso-06">
   <div class="wrap">
     <div class="case-header reveal">
       <div class="case-top">
-        <span class="case-num">05</span>
+        <span class="case-num">06</span>
         <div>
           <h2 class="h3 line-draw">Christopher Pontigo</h2>
           <p class="mono case-role">Deportista de contacto | Boxeo</p>
@@ -610,6 +640,48 @@ body.is-loaded .hero-title .l:nth-child(3) span{ transition-delay:.18s; }
       <div class="case-objetivo reveal">
         <p class="mono">Objetivo</p>
         <p>Disminuir las molestias, recuperar la funcionalidad del brazo y favorecer un mejor desempeño laboral y deportivo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section case" id="caso-07">
+  <div class="wrap">
+    <div class="case-header reveal">
+      <div class="case-top">
+        <span class="case-num">07</span>
+        <div>
+          <h2 class="h3 line-draw">Alexander Fichelman</h2>
+          <p class="mono case-role">Deportista de contacto | Jiu-Jitsu y MMA</p>
+        </div>
+      </div>
+      <p class="case-diagnosis">Hallazgos de evaluación: Molestias en ambos pies asociadas a las demandas deportivas y alteraciones posturales de columna, con asimetrías observadas durante la evaluación.</p>
+    </div>
+
+    <figure class="case-photo reveal">
+      <div class="photo-frame">
+        <img src="assets/img/af.jpeg" alt="Alexander Fichelman, deportista de Jiu-Jitsu y MMA." loading="lazy">
+      </div>
+      <figcaption class="mono photo-tag"><b>Alexander Fichelman</b> · Jiu-Jitsu y MMA</figcaption>
+    </figure>
+
+    <div class="case-body reveal" style="--d:100ms">
+      <p>Alexander acudió a atención kinésica por molestias en los dedos de ambos pies, asociadas principalmente a las exigencias técnicas de su disciplina deportiva, que involucran arrastres, apoyos repetitivos y posiciones de hiperextensión del hallux y los demás dedos. Además, durante la evaluación general se identificaron alteraciones posturales a nivel de columna, acompañadas de molestias y limitaciones en la movilidad de espalda.</p>
+      <p>Se desarrolló un plan de rehabilitación individualizado, con un enfoque integral, orientado principalmente a disminuir las molestias en los pies y espalda, recuperar la movilidad, mejorar la postura y fortalecer la musculatura involucrada.</p>
+      <p>El tratamiento incorporó terapia manual, ejercicios de movilidad articular, fortalecimiento muscular, ejercicios de estabilidad y técnicas de relajación de la musculatura de espalda, considerando las exigencias físicas y los impactos propios de sus disciplinas deportivas. Durante su proceso de rehabilitación, Alexander ha mantenido sus actividades deportivas, buscando mejorar su funcionalidad y tolerancia a las exigencias propias del Jiu-Jitsu y las artes marciales mixtas (MMA).</p>
+    </div>
+
+    <div class="case-footer">
+      <div class="case-tags reveal">
+        <span class="tag">Terapia manual</span>
+        <span class="tag">Movilidad articular</span>
+        <span class="tag">Fortalecimiento</span>
+        <span class="tag">Estabilidad</span>
+        <span class="tag">Relajación muscular</span>
+      </div>
+      <div class="case-objetivo reveal">
+        <p class="mono">Objetivo</p>
+        <p>Disminuir las molestias recurrentes, mejorar la movilidad y estabilidad de los pies y la columna, fortalecer la musculatura involucrada y favorecer su rendimiento y continuidad deportiva, previniendo limitaciones asociadas a las exigencias de sus disciplinas.</p>
       </div>
     </div>
   </div>
@@ -658,7 +730,6 @@ body.is-loaded .hero-title .l:nth-child(3) span{ transition-delay:.18s; }
   "use strict";
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   requestAnimationFrame(function(){ document.body.classList.add("is-loaded"); });
-
   var header = document.querySelector(".site-header");
   var hero = document.querySelector(".hero");
   function onScroll(){
@@ -669,7 +740,6 @@ body.is-loaded .hero-title .l:nth-child(3) span{ transition-delay:.18s; }
   }
   onScroll();
   window.addEventListener("scroll", onScroll, { passive:true });
-
   var btn = document.getElementById("menuBtn");
   var nav = document.getElementById("nav");
   if (btn && nav) {
@@ -684,7 +754,6 @@ body.is-loaded .hero-title .l:nth-child(3) span{ transition-delay:.18s; }
       if (e.target.tagName === "A" && nav.classList.contains("is-open")) btn.click();
     });
   }
-
   var targets = document.querySelectorAll(".reveal");
   if (reduce || !("IntersectionObserver" in window)) {
     targets.forEach(function(el){ el.classList.add("is-in"); });
